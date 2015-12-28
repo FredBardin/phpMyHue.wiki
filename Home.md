@@ -1,4 +1,4 @@
-Welcome to the wiki!
+### Welcome to the phpMyHue wiki !
 
 See existing content on the right pane.
 
