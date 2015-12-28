@@ -1,0 +1,1 @@
+![phpMyHue](https://github.com/FredBardin/phpMyHue/blob/master/img/phpmyhue.png)
