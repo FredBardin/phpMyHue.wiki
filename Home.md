@@ -2,4 +2,6 @@
 
 Welcome to the wiki!
 
-More content will come soon during december
+See existing content on the right pane.
+
+More content will come soon.
