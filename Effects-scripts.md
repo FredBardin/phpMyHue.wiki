@@ -53,9 +53,9 @@ The available tags are the following :
 >* **id** : id of the target light (mandatory).
 >* **_attribute_** :  list of _attribute(s)_ to be set for the light (at least 1 is mandatory). (see [official light api](http://www.developers.meethue.com/documentation/lights-api) or [official group api](http://www.developers.meethue.com/documentation/groups-api) for attributes details) 
 
->ie.: `<light id="1" on="true" bri="$stdbri" />` turn on light with id 1 and set brightness with value stored on var 'stdbri'  
->`<light id="4" on="true" effect="colorloop" />` turn on light with id 4 and launch a colorloop on it,  
->`<group id="0" on="false" />` tur off all lights
+>ie.: `<light id="1" on="true" bri="$stdbri" />` turn on light with id 1 and set brightness with value stored in var 'stdbri'  
+>`<light id="4" on="true" effect="colorloop" />` turn on light with id 4 and launch a colorloop on it  
+>`<group id="0" on="false" />` turn off all lights
 
 ###`<scene />`
 >Recall a scene with its name (use `<group />` with attribute scene to recall a scene with its id - see [group state](http://www.developers.meethue.com/documentation/groups-api#253_body_example))  
