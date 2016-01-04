@@ -63,6 +63,7 @@ The available tags are the following :
 >* **name** : name of the scene to recall (mandatory).
 
 >ie.: `<scene name="myscene" />`  
+
 >**Remarks** :
 >* If the scene name exists several times, the first scene id returned by the bridge and matching the name is taken.  
 >* When recalling a scene, it takes some times for the bridge to update all lights attributes (light on/off, color informations, ...), so it can be difficult to use the result in a script even with a timer. 
