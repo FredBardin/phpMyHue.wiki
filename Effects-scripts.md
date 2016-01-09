@@ -9,6 +9,7 @@ Comments can be added in a script with the html/xml syntax : `<!-- ... -->`.
 Everything inside a comment block will be ignored during scripts execution.
 
 Scripts samples can be found into [effects directory](https://github.com/FredBardin/phpMyHue/tree/master/effects).
+After installation, effects scripts are stored into effects directory too.
 
 ***
 
