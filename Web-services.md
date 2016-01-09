@@ -1,5 +1,5 @@
 phpMyhue has some simple web services available.  
-'Simple' means that they are only built with url+query string and json for data. 
+'Simple' means that they are _simply_ built with url+query string and json for data. 
 ***
 The available services are the following :  
 
