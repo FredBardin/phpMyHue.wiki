@@ -17,7 +17,7 @@ The available services are the following :
 >* **url** : _\<phpmyhue\>_/main.php?rt=runeffect  
 >* **parameters** :  
 >    - _effect_ : name of effect file to launch (without the .xml extension)
->    - _debug_ : Optional - if present, launch effect in trace mode
+>    - _debug_ : Optional - if set to true, launch effect in trace mode, default: false 
 
 >ie. : _\<phpmyhue\>_/main.php?rt=runeffect&effect=celebration  
 >launch effect script 'celebration.xml'  
