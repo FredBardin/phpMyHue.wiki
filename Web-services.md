@@ -6,9 +6,9 @@ The available services are the following :
 ### Hue commands
 >* **url** : _\<phpmyhue\>_/hueapi_cmd.php  
 >* **parameters** :  
-> _action_ : hue bridge object to target  (ie: lights, lights/_\<id>\_/state, groups, ...)  
-> _cmdjs_ : command content to send to hue bridge in json format (see [offcial api documentation](http://www.developers.meethue.com/philips-hue-api) for details)  
-> _method_ : Optional - http method to use to interact with hue rest interface, default: put (=modify)
+>* _action_ : hue bridge object to target  (ie: lights, lights/_\<id>\_/state, groups, ...)  
+>* _cmdjs_ : command content to send to hue bridge in json format (see [offcial api documentation](http://www.developers.meethue.com/philips-hue-api) for details)  
+>* _method_ : Optional - http method to use to interact with hue rest interface, default: put (=modify)
 
 >ie. : _\<phpmyhue>\_/hueapi_cmd.php?action=lights/1/state&cmdjs={"on":true}  
 >turn on light with id 1 
@@ -16,8 +16,8 @@ The available services are the following :
 ### Scripts 
 >* **url** : _\<phpmyhue>\_/main.php?rt=runeffect  
 >* **parameters** :  
-> effect : name of effect file to launch (without the .xml extension)
-> debug : Optional - if present, launch effect in trace mode
+> _effect_ : name of effect file to launch (without the .xml extension)
+> _debug_ : Optional - if present, launch effect in trace mode
 
 >ie. : _\<phpmyhue>\_/main.php?rt=runeffect&effect=celebration  
 >launch effect script 'celebration.xml'  
