@@ -13,7 +13,7 @@ The available services are the following :
 >ie. : _\<phpmyhue\>_/hueapi_cmd.php?action=lights/1/state&cmdjs={"on":true}  
 >turn on light with id 1 
 
-### Scripts launching
+### Effects scripts launching
 >* **url** : _\<phpmyhue\>_/main.php?rt=runeffect  
 >* **parameters** :  
 >    - _effect_ : name of effect file to launch (without the .xml extension)
