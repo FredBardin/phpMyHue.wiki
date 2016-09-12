@@ -31,22 +31,22 @@ The available tags are the following :
 >ie.: `<var name="var1" value="10" />, <var name="var2" value="$var1" />`
 
 ###`<getcolor />`
->Store the color attributes of a light  
+>Store the color attributes and the 'on' state of a light  
 >Attributes :
 >* **id** : id of the source light (mandatory).
 >* **name** : name of the stored color attributes (mandatory).
 
->ie.: `<getcolor id="2" name="color2" />` store the color informations of light id 2 under the name "color2"
+>ie.: `<getcolor id="2" name="color2" />` store the color and status informations of light id 2 under the name "color2"
 
 ###`<setcolor />`
->Set the color attributes of a light or a lights group from a previously stored attributes (see `<getcolor />`)  
+>Set the color attributes and the 'on' state of a light or a lights group from a previously stored attributes (see `<getcolor />`)  
 >Attributes :
 >* **id** : id of the target light or lights group (mandatory).
 >* **name** : name of the stored color attributes to use (mandatory).
 >* **type** : value "light" or "group" (optional). "light" is the default type if not present.
 >* **transitiontime** : value of transitiontime in 1/10 second (optional) (see [official light api](http://www.developers.meethue.com/documentation/lights-api) for more details)
 
->ie.: `<setcolor id="1" name="color2" />` set stored color attribute "color2" to light id 1
+>ie.: `<setcolor id="1" name="color2" />` set stored color and status attribute "color2" to light id 1
 
 ###`<light />` or `<group />`
 >Set state attributes for a light or a group of lights  
