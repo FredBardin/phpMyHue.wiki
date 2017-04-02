@@ -1,4 +1,4 @@
-phpMyhue has some simple web services available.  
+phpMyHue has some simple web services available.  
 'Simple' means that they are _simply_ built with url+query string and json for data. 
 ***
 The available services are the following :  
@@ -19,7 +19,7 @@ The available services are the following :
 >    - _effect_ : name of effect file to launch (without the .xml extension)
 >    - _debug_ : Optional - if set to true, launch effect in trace mode, default: false 
 
->ie. : _\<phpmyhue\>_/main.php?rt=runeffect&effect=celebration  
->launch effect script 'celebration.xml'  
+>ie. : _\<phpmyhue\>_/main.php?rt=runeffect&effect=garland
+>launch effect script 'garland.xml'  
 
 >Remark : effect file names are case sensitive depending on your web server operating system.
