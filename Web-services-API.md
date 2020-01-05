@@ -1,7 +1,7 @@
-phpMyHue has some simple web services available.  
+phpMyHue has some simple web services API available.  
 'Simple' means that they are _simply_ built with url+query string and json for data. 
 ***
-The available services are the following :  
+The available services API are the following :  
 
 ### Hue commands
 >* **url** : _\<phpmyhue\>_/hueapi_cmd.php  
