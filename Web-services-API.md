@@ -1,4 +1,4 @@
-phpMyHue has some simple web services API available.  
+PhpMyHue has some simple web services API available.  
 'Simple' means that they are _simply_ built with url+query string and json for data. 
 ***
 The available services API are the following :  
@@ -11,7 +11,7 @@ The available services API are the following :
 >    - _method_ : Optional - http method to use to interact with hue rest interface, default: put (=modify)
 
 >ie. : _\<phpmyhue\>_/hueapi_cmd.php?action=lights/1/state&cmdjs={"on":true}  
->turn on light with id 1 
+>turns on light with id 1 
 
 ### Effects scripts launching
 >* **url** : _\<phpmyhue\>_/main.php?rt=runeffect  
